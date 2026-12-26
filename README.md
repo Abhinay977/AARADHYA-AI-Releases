@@ -16,7 +16,7 @@ Official public release page for **AARADHYA AI** — a voice-first AI companion 
 | **Requirements** | Android 8.0 (API 26) or newer |
 | **Updated** | 2026-12-22 |
 
-**[Download APK from Releases](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/releases/latest)**
+**[Download APK from Releases](https://github.com/Abhinay977/AARADHYA-AI-Releases)**
 
 ### Verify File Integrity (SHA-256)
 
