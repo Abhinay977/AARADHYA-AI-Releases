@@ -1,6 +1,6 @@
 # AARADHYA AI (Android)
 
-Official public release page for **AARADHYA AI** — a voice-first AI companion for Android.
+Official public release repository for **AARADHYA AI** — a voice-first AI companion for Android.
 
 > This repository hosts **official compiled APK releases only**. The source code is private and proprietary.
 
@@ -16,7 +16,8 @@ Official public release page for **AARADHYA AI** — a voice-first AI companion 
 | **Requirements** | Android 8.0 (API 26) or newer |
 | **Updated** | 2026-12-22 |
 
-**[Download APK from Releases]([https://github.com/Abhinay977/AARADHYA-AI-Releases](https://github.com/Abhinay977/AARADHYA-AI-Releases/releases/latest))**
+- **[View Latest Release](https://github.com/Abhinay977/AARADHYA-AI-Releases/releases/latest)**
+- **[Direct APK Download (`v1.0.0`)](https://github.com/Abhinay977/AARADHYA-AI-Releases/releases/download/v1.0.0/AARADHYA-AI-v1.0.0-release.apk)**
 
 ### Verify File Integrity (SHA-256)
 
@@ -52,7 +53,7 @@ Verify after downloading:
 
 ## Installation
 
-1. Download `AARADHYA-AI-v1.0.0-release.apk` from the [Releases page](https://github.com/YOUR_USERNAME/YOUR_REPO_NAME/releases/latest).
+1. Download `AARADHYA-AI-v1.0.0-release.apk` from the [Releases page](https://github.com/Abhinay977/AARADHYA-AI-Releases/releases/latest).
 2. Open the APK on your Android phone.
 3. If prompted, allow **Install unknown apps** for your browser or file manager.
 4. Open **AARADHYA**, enter your own **Google Gemini API key**, and grant the permissions you want to use.
@@ -79,12 +80,18 @@ You can disable AARADHYA at any time using **Stop AI** inside the app or by revo
 
 - This app requires your own **Google Gemini API key**, which is stored locally on your device.
 - Android cloud backups are disabled (`allowBackup="false"`).
-- Always download APKs only from the official Releases page of this repository and verify the SHA-256 hash above.
+- Always download APKs only from the [official Releases page](https://github.com/Abhinay977/AARADHYA-AI-Releases/releases) and verify the SHA-256 checksum above.
+
+---
+
+## Support
+
+Found a bug or have a suggestion? Open an issue on the [Issues page](https://github.com/Abhinay977/AARADHYA-AI-Releases/issues).
 
 ---
 
 ## License
 
-**All Rights Reserved.**
+See the [LICENSE](LICENSE) file in this repository for full terms.
 
-Copyright © 2026 AARADHYA. The APK and all related materials are provided for personal installation only. You may not redistribute, modify, reverse engineer, decompile, or copy this application without written permission from the copyright holder.
+Copyright © 2026 AARADHYA. All rights reserved.
